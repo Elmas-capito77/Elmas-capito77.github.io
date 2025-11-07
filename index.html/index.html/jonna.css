@@ -1,0 +1,29 @@
+h1{
+
+font-size: 150px;
+
+
+
+}
+button{
+
+align-items: center;
+
+}
+p{
+text-align: center;
+margin: 20px;
+border: 50px solid greenyellow;
+font-size: 80px;
+background-color: greenyellow;
+}
+img{
+
+position: absolute;
+right: 0px;
+}
+footer{
+
+position: absolute;
+left: 1400px;
+}

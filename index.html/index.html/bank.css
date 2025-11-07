@@ -1,0 +1,96 @@
+h1{
+    color: white;
+border: 50px solid rgb(85, 85, 170);
+background-color: rgb(85, 85, 170);
+font-size: 50px;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+h2{
+
+
+font-size: 45px;    
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+
+}
+body{
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+
+}
+p{
+
+font-size: 35px;    
+
+
+}
+img{
+
+position: absolute;
+right: 1525px;
+
+
+}
+#p {
+ position: absolute;
+ left:0px
+}
+#e{
+position: absolute;
+left: 600px
+}
+#w{
+position: absolute;
+right: 500px}
+#n{
+position: absolute;
+right: 900px}
+#q{
+position: absolute;
+right: 230px}
+#f{
+position: absolute;
+left: 10px}
+button{
+font-size: 35px;
+
+position: absolute;
+right: 0px}
+
+input[type="number"] {
+  width: 400px;    /* más ancho */
+  height: 40px;    /* más alto */
+  font-size: 20px; /* tamaño del texto dentro */
+  padding: 5px;    /* espacio interior */
+}
+
+#o{
+
+position: absolute;
+right: 1500px;
+}
+
+img{
+
+position: absolute;
+right: 0px;
+}
+#k{
+
+position: absolute;
+right: 1400px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+

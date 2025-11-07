@@ -1,0 +1,35 @@
+body{
+background: url(paisaje-ST.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+}
+img{
+
+    margin: 0;
+    padding: 0;
+position: absolute;
+left: 500px;
+top: 500px;
+}
+h1{
+    text-align: center;
+    font-size: 150px;
+}
+div{
+
+position: absolute;
+right: 900px;
+bottom: 1100px;
+}
+#r{
+position: absolute;
+left: 80px;
+
+
+}
+
+
