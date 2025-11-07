@@ -1,0 +1,65 @@
+body {
+background-image: url(Fondos-de-corazones.jpg);
+
+
+
+}
+li{
+    display: flex; 
+
+    
+}
+h1{
+    text-align: center;
+    font-size: 55px;
+    font-family: 'Times New Roman', Times, serif;
+}
+p{
+font-size: 40px;
+
+}
+
+div{
+    text-align: center;
+
+}
+.nose{
+    margin: 50px;
+    overflow: hidden;      
+    position: relative;
+    display: inline-block;
+}
+.nose img{
+    transition: transform 0.4s;
+}
+.info{
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.nose:hover img{
+    transform: scale(2.1);
+}
+.nose:hover .info{
+    opacity: 1;
+}
+
+#s {
+ position: absolute;
+ left: 200px
+}
+#e{
+position: absolute;
+left: 800px
+}
+#w{
+position: absolute;
+left: 1430px}
+
